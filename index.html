@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayushmaan Kothari | Portfolio</title>
-  <meta name="description" content="Portfolio of Ayushmaan Kothari — CSE student interested in FinTech, Open-Source development, programming fundamentals, and scalable systems.">
-  <meta name="keywords" content="Ayushmaan Kothari, CSE student, FinTech, Open-Source, programming, scalable systems, portfolio, competitive programming, B.Tech">
+  <title>Ayushmaan Kothari | Portfolio | CSE Student</title>
+  <meta name="description" content="Portfolio of Ayushmaan Kothari — CSE student exploring FinTech, Open-Source development, data structures, algorithms, web development, and core computer science subjects.">
+  <meta name="keywords" content="Ayushmaan Kothari, CSE student, FinTech, Open-Source, data structures, algorithms, web development, portfolio, competitive programming, B.Tech AIML">
   <meta name="author" content="Ayushmaan Kothari">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://ayushmaankothari2006.com/">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Ayushmaan Kothari | Portfolio">
-  <meta property="og:description" content="Portfolio of Ayushmaan Kothari — CSE student interested in FinTech, Open-Source development, programming fundamentals, and scalable systems.">
+  <meta property="og:title" content="Ayushmaan Kothari | Portfolio | CSE Student">
+  <meta property="og:description" content="Portfolio of Ayushmaan Kothari — CSE student exploring FinTech, Open-Source development, data structures, algorithms, web development, and core computer science subjects.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ayushmaankothari2006.com/">
   <meta property="og:site_name" content="Ayushmaan Kothari Portfolio">
@@ -20,8 +20,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Ayushmaan Kothari | Portfolio">
-  <meta name="twitter:description" content="CSE student exploring FinTech, Open-Source development, and scalable systems.">
+  <meta name="twitter:title" content="Ayushmaan Kothari | Portfolio | CSE Student">
+  <meta name="twitter:description" content="Portfolio of Ayushmaan Kothari — CSE student exploring FinTech, Open-Source development, data structures, algorithms, and core CS subjects.">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -32,7 +32,7 @@
         "@type": "WebSite",
         "name": "Ayushmaan Kothari Portfolio",
         "url": "https://ayushmaankothari2006.com/",
-        "description": "Personal portfolio of Ayushmaan Kothari — CSE student exploring FinTech, Open-Source, and scalable systems."
+        "description": "Portfolio of Ayushmaan Kothari — CSE student exploring FinTech, Open-Source development, data structures, algorithms, web development, and core computer science subjects."
       },
       {
         "@type": "Person",
@@ -40,7 +40,7 @@
         "url": "https://ayushmaankothari2006.com/",
         "email": "ayushmaankothari2006@gmail.com",
         "jobTitle": "Computer Science Student",
-        "knowsAbout": ["FinTech", "Open-Source Development", "Programming Fundamentals", "Scalable System Design", "Competitive Programming"],
+        "knowsAbout": ["FinTech", "Open-Source Development", "Data Structures", "Algorithms", "Web Development", "Competitive Programming"],
         "sameAs": [
           "https://www.linkedin.com/in/ayushmaankothari2006/",
           "https://github.com/ayushmaankothari2006",
@@ -70,16 +70,29 @@
   <header class="navbar" id="navbar">
     <nav class="container nav-container">
       <a href="#home" class="nav-logo">ayushmaankothari2006<span>.com</span></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
-        <span></span><span></span><span></span>
-      </button>
+
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#profiles" class="nav-link">Profiles</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#home" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="#profiles" class="nav-link" data-i18n="nav_profiles">Profiles</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
       </ul>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" id="langEN" aria-pressed="true">EN</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" id="langGE" aria-pressed="false">GE</button>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="theme-icon-light">&#9728;&#65039;</span>
+          <span class="theme-icon-dark">&#127769;</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </nav>
   </header>
 
@@ -88,13 +101,13 @@
     <!-- ========== HOME / HERO ========== -->
     <section id="home" class="section hero-section">
       <div class="container hero-content">
-        <h1>Hi, I'm <span class="highlight">Ayushmaan Kothari</span></h1>
-        <p class="hero-subtitle">Computer Science student exploring <strong>FinTech</strong>, <strong>Open-Source development</strong>, and practical applications of modern computing technologies.</p>
-        <p class="hero-text">Focused on strong programming fundamentals, scalable system design concepts, and contributing to open-source ecosystems. Actively growing skills through hands-on learning and competitive programming.</p>
+        <h1><span data-i18n="hero_greeting">Hi, I'm</span> <span class="highlight">Ayushmaan Kothari</span></h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">Computer Science student exploring <strong>FinTech</strong>, <strong>Open-Source development</strong>, and practical applications of computer science fundamentals.</p>
+        <p class="hero-text" data-i18n="hero_text">Focused on improving problem-solving skills, understanding system-level concepts, and contributing to open-source ecosystems. Actively practicing competitive programming and modern software development.</p>
         <div class="hero-cta">
-          <a href="https://github.com/ayushmaankothari2006" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View GitHub</a>
-          <a href="https://leetcode.com/u/ayushmaankothari06/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View LeetCode</a>
-          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          <a href="https://github.com/ayushmaankothari2006" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="cta_github">View GitHub</a>
+          <a href="https://leetcode.com/u/ayushmaankothari06/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="cta_leetcode">View LeetCode</a>
+          <a href="#contact" class="btn btn-secondary" data-i18n="cta_contact">Contact Me</a>
         </div>
       </div>
     </section>
@@ -102,23 +115,22 @@
     <!-- ========== ABOUT ========== -->
     <section id="about" class="section">
       <div class="container">
-        <h2 class="section-title">About Me</h2>
+        <h2 class="section-title" data-i18n="about_title">About Me</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p>I'm <strong>Ayushmaan Kothari</strong>, a Computer Science &amp; Engineering student pursuing <strong>B.Tech CSE (Hons.) with a specialization in AIML</strong>. My primary interests lie in <strong>FinTech</strong> and <strong>Open-Source development</strong>, where I'm drawn to building practical, real-world solutions using modern computing technologies.</p>
-            <p>I believe in mastering <strong>programming fundamentals</strong> first — strong foundations in data structures, algorithms, and system design form the backbone of every great software engineer. I actively practice competitive programming to sharpen my problem-solving ability.</p>
-            <p>I also have exposure to <strong>core Computer Science subjects</strong> including Operating Systems, Database Systems, and Object-Oriented Programming. On the applied side, I'm learning the basics of NLP, Machine Learning, and Deep Learning through coursework and self-study.</p>
-            <p>I'm always open to collaborating on meaningful open-source projects, learning from the developer community, and exploring emerging technologies in the FinTech space.</p>
+            <p data-i18n="about_p1">I'm <strong>Ayushmaan Kothari</strong>, a Computer Science &amp; Engineering student pursuing <strong>B.Tech CSE (Hons.) with a specialization in AIML</strong>. My primary interests lie in <strong>FinTech</strong> and <strong>Open-Source development</strong>, where I'm drawn to building practical, real-world solutions using modern computing technologies.</p>
+            <p data-i18n="about_p2">I believe in mastering <strong>programming fundamentals</strong> first — strong foundations in data structures, algorithms, and system design form the backbone of every great software engineer. I actively practice competitive programming to sharpen my problem-solving ability.</p>
+            <p data-i18n="about_p3">I also have exposure to <strong>core Computer Science subjects</strong> including Operating Systems, Database Systems, and Object-Oriented Programming. On the applied side, I'm learning the basics of NLP, Machine Learning, and Deep Learning through coursework and self-study.</p>
+            <p data-i18n="about_p4">I'm always open to collaborating on meaningful open-source projects, learning from the developer community, and exploring emerging technologies in the FinTech space.</p>
           </div>
           <div class="about-details">
-            <h3>Quick Facts</h3>
+            <h3 data-i18n="about_quick_facts">Quick Facts</h3>
             <ul class="about-list">
-              <li><strong>Degree:</strong> B.Tech CSE (Hons.) AIML</li>
-              <li><strong>Interests:</strong> FinTech, Open-Source</li>
-              <li><strong>LeetCode:</strong> 150+ Problems Solved</li>
+              <li><strong data-i18n="about_degree_label">Degree:</strong> B.Tech CSE (Hons.) AIML</li>
+              <li><strong data-i18n="about_interests_label">Interests:</strong> FinTech, Open-Source</li>
+              <li><strong>LeetCode:</strong> <span data-i18n="about_leetcode_val">150+ Problems Solved</span></li>
               <li><strong>Email:</strong> ayushmaankothari2006@gmail.com</li>
             </ul>
-            <a href="resume.pdf" download class="btn btn-primary" style="margin-top:1rem;">Download Resume</a>
           </div>
         </div>
       </div>
@@ -127,42 +139,49 @@
     <!-- ========== SKILLS ========== -->
     <section id="skills" class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title" data-i18n="skills_title">Skills</h2>
         <div class="skills-grid">
 
-          <div class="skill-card">
-            <h3>Programming Languages</h3>
+          <div class="skill-card skill-card--primary">
+            <h3 data-i18n="skill_dsa">Data Structures &amp; Algorithms</h3>
             <ul class="skill-list">
               <li>C</li>
               <li>C++</li>
               <li>Java</li>
-              <li>Python</li>
             </ul>
           </div>
 
-          <div class="skill-card">
-            <h3>Frontend Development</h3>
+          <div class="skill-card skill-card--primary">
+            <h3 data-i18n="skill_webdev">Web Development</h3>
             <ul class="skill-list">
               <li>HTML</li>
               <li>CSS</li>
+              <li>Python</li>
+              <li>Oracle SQL</li>
             </ul>
           </div>
 
-          <div class="skill-card">
-            <h3>Specialized CS Subjects</h3>
+          <div class="skill-card skill-card--primary">
+            <h3 data-i18n="skill_corecs">Core CS Subjects</h3>
             <ul class="skill-list">
-              <li>Operating Systems</li>
-              <li>Database Systems</li>
-              <li>Object-Oriented Programming</li>
-              <li>NLP Fundamentals</li>
-              <li>Machine Learning Basics</li>
-              <li>Deep Learning Basics</li>
-              <li>Transformers / LLM Basics</li>
+              <li data-i18n="skill_os">Operating Systems</li>
+              <li data-i18n="skill_dbms">Database Systems</li>
+              <li data-i18n="skill_oop">Object-Oriented Programming</li>
             </ul>
           </div>
 
           <div class="skill-card">
-            <h3>Frameworks &amp; Libraries</h3>
+            <h3 data-i18n="skill_specialized">Specialized CS Subjects</h3>
+            <ul class="skill-list">
+              <li data-i18n="skill_nlp">NLP Fundamentals</li>
+              <li data-i18n="skill_ml">Machine Learning Basics</li>
+              <li data-i18n="skill_dl">Deep Learning Basics</li>
+              <li data-i18n="skill_llm">Transformers / LLM Basics</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skill_frameworks">Frameworks &amp; Libraries</h3>
             <ul class="skill-list">
               <li>NumPy</li>
               <li>Pandas</li>
@@ -173,7 +192,7 @@
           </div>
 
           <div class="skill-card">
-            <h3>Tools &amp; Platforms</h3>
+            <h3 data-i18n="skill_tools">Tools &amp; Platforms</h3>
             <ul class="skill-list">
               <li>Git</li>
               <li>GitHub</li>
@@ -186,30 +205,15 @@
             </ul>
           </div>
 
-          <div class="skill-card">
-            <h3>Databases</h3>
-            <ul class="skill-list">
-              <li>Oracle SQL</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Languages</h3>
-            <ul class="skill-list">
-              <li>English (Professional)</li>
-              <li>Hindi (Native)</li>
-            </ul>
-          </div>
-
         </div>
       </div>
     </section>
 
-    <!-- ========== CODING PROFILES ========== -->
+    <!-- ========== PROFILES ========== -->
     <section id="profiles" class="section">
       <div class="container">
-        <h2 class="section-title">Coding Profiles</h2>
-        <p class="section-subtitle">Connect with me across platforms</p>
+        <h2 class="section-title" data-i18n="profiles_title">Profiles</h2>
+        <p class="section-subtitle" data-i18n="profiles_subtitle">Connect with me across platforms</p>
         <div class="profiles-grid">
           <a href="https://github.com/ayushmaankothari2006" target="_blank" rel="noopener noreferrer" class="profile-card">
             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -234,34 +238,29 @@
     <!-- ========== CONTACT ========== -->
     <section id="contact" class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <p class="section-subtitle">Have a question or want to collaborate? Feel free to reach out.</p>
+        <h2 class="section-title" data-i18n="contact_title">Contact</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">Have a question or want to collaborate? Feel free to reach out.</p>
         <div class="contact-grid">
-          <form class="contact-form" id="contactForm" action="https://formsubmit.co/ayushmaankothari2006@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New Portfolio Contact Message">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" value="https://ayushmaankothari2006.com/#contact">
-            <input type="text" name="_honey" style="display:none">
+          <form class="contact-form" id="contactForm" novalidate>
             <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" required placeholder="Your Name" autocomplete="name">
+              <label for="name" data-i18n="form_name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your Name" autocomplete="name" data-i18n-placeholder="form_name_ph">
             </div>
             <div class="form-group">
-              <label for="email">Email</label>
+              <label for="email" data-i18n="form_email">Email</label>
               <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email">
             </div>
             <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+              <label for="message" data-i18n="form_message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Your message..." data-i18n-placeholder="form_message_ph"></textarea>
             </div>
-            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div class="form-error" id="formError" role="alert"></div>
+            <button type="submit" class="btn btn-primary" data-i18n="form_send">Send Message</button>
           </form>
           <div class="contact-info">
-            <h3>Get In Touch</h3>
-            <p>You can also reach me directly via email:</p>
-            <a href="mailto:ayushmaankothari2006@gmail.com" class="btn btn-outline">
-              ayushmaankothari2006@gmail.com
-            </a>
+            <h3 data-i18n="contact_get_in_touch">Get In Touch</h3>
+            <p data-i18n="contact_also_reach">You can also reach me directly via email:</p>
+            <a href="mailto:ayushmaankothari2006@gmail.com" class="btn btn-outline" data-i18n="contact_email_btn">Email Me Directly</a>
             <div class="contact-socials">
               <a href="https://github.com/ayushmaankothari2006" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -286,7 +285,7 @@
   <!-- ========== FOOTER ========== -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 Ayushmaan Kothari. All rights reserved.</p>
+      <p>&copy; 2026 Ayushmaan Kothari. <span data-i18n="footer_rights">All rights reserved.</span></p>
     </div>
   </footer>
 
