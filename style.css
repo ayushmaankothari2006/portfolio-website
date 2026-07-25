@@ -401,6 +401,37 @@ img {
   font-size: 0.9rem;
 }
 
+/* ========== EXPERIENCE ========== */
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.experience-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+}
+
+.experience-card h3 {
+  font-size: 1.15rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.experience-org {
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.experience-card p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
 /* ========== PROFILES ========== */
 .profiles-grid {
   display: grid;
